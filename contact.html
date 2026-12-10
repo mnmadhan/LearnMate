@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnMate | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="images/logo.svg" alt="LearnMate logo" width="40" height="40">
+      <h2>LearnMate</h2>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="contact.html">Contact</a>
+      <a href="bootstrap-demo.html">Bootstrap Demo</a>
+      <a href="ai-prompts.html">AI Prompts</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact &amp; Feedback</h1>
+    <p>Tell us what you want to learn next. Try submitting with empty fields to see the browser validation.</p>
+
+    <!-- action="#" means the form does not go anywhere yet (no backend).
+         The browser still checks required / pattern / minlength before submitting. -->
+    <form action="#" method="get">
+
+      <div class="form-row">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required minlength="3">
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="form-row">
+        <label for="phone">Phone (optional)</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digits">
+        <span class="hint">Digits only, no spaces.</span>
+      </div>
+
+      <div class="form-row">
+        <label for="course">Favourite course</label>
+        <select id="course" name="course">
+          <option value="">-- choose one --</option>
+          <option value="html">HTML &amp; CSS</option>
+          <option value="js">JavaScript</option>
+          <option value="react">React</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Your level</legend>
+        <label><input type="radio" name="level" value="beginner" checked> Beginner</label>
+        <label><input type="radio" name="level" value="intermediate"> Intermediate</label>
+      </fieldset>
+
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" maxlength="300"></textarea>
+      </div>
+
+      <p><label><input type="checkbox" name="agree" required> I agree to receive course updates</label></p>
+
+      <button type="submit">Send</button>
+      <button type="reset" class="btn-outline">Clear</button>
+
+      <!-- TODO (students): add a date input for "preferred start date" and a number input for age -->
+    </form>
+  </main>
+
+  <footer>
+    <p>LearnMate Student Platform</p>
+  </footer>
+</body>
+</html>
